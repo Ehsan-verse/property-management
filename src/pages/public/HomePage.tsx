@@ -47,7 +47,7 @@ export default function HomePage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             <BuildingFloorCard
               floor="Ground Floor"
-              name="Owner Residence"
+              name="Khalid residence"
               units={0}
               isOwnerResidence
               color="from-manzil-100 to-manzil-50"
